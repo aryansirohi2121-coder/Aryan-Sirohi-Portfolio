@@ -1,0 +1,107 @@
+[
+  {
+    "repository": "NST-DEVFORGE/DevForge",
+    "number": 161,
+    "title": "fix(a11y): connect labels to form fields in offer-letter admin forms",
+    "mergedAt": "2026-09-24",
+    "issue": 79,
+    "problem": "The offer-letter form rendered labels beside their inputs without associating them. The bulk recipients textarea also lacked an accessible name.",
+    "solution": "I wrapped fields in their native labels in both admin forms and gave the bulk textarea the accessible name “Recipients.”",
+    "impact": "Assistive technology can announce what the controls are for, and clicking a visible label focuses its field.",
+    "skills": [
+      "React",
+      "TypeScript",
+      "HTML form accessibility",
+      "ARIA"
+    ]
+  },
+  {
+    "repository": "estherg12/ChessGameBot",
+    "number": 9,
+    "title": "feat: integrate audio feedback using pygame.mixer",
+    "mergedAt": "2026-12-09",
+    "issue": 2,
+    "problem": "The chess game had no audible cues for moves or changes in game state.",
+    "solution": "I integrated pygame.mixer and routed player and bot moves through a shared helper that selects a move, capture, check or game-over cue. The loader accepts optional WAV or OGG files and handles unavailable audio devices.",
+    "impact": "With audio assets installed, players can hear what happened on the board. Play still works when audio is unavailable.",
+    "skills": [
+      "Python",
+      "Pygame",
+      "pygame.mixer",
+      "Exception handling"
+    ]
+  },
+  {
+    "repository": "estherg12/ChessGameBot",
+    "number": 8,
+    "title": "Highlight valid destination squares with dots on piece click (#1)",
+    "mergedAt": "2026-12-09",
+    "issue": 1,
+    "problem": "Selecting a piece gave players no visual indication of its legal destinations or capture options.",
+    "solution": "I used the board’s legal moves to draw dots on open squares and rings for captures. The hints update when players change their selection and clear after a move or deselection.",
+    "impact": "Players can see where a selected piece can move and distinguish captures at a glance.",
+    "skills": [
+      "Python",
+      "Pygame",
+      "python-chess",
+      "UI state management"
+    ]
+  },
+  {
+    "repository": "estherg12/ChessGameBot",
+    "number": 7,
+    "title": "Fix bot thinking delay (#5)",
+    "mergedAt": "2026-09-14",
+    "issue": 5,
+    "problem": "The bot moved almost immediately on shallow searches, making its turns feel abrupt.",
+    "solution": "I added a randomized 500–1,500 ms delay and used pygame.time.get_ticks() to track it in the main loop before starting the bot’s move search.",
+    "impact": "Bot turns have a more natural pause, and the window continues processing events during the wait.",
+    "skills": [
+      "Python",
+      "Pygame",
+      "Event loops",
+      "Non-blocking timers"
+    ]
+  },
+  {
+    "repository": "NST-DEVFORGE/workbook",
+    "number": 35,
+    "title": "Sign the workbook: Aryan Sirohi",
+    "mergedAt": "2026-09-22",
+    "problem": "The workbook onboarding exercise asked contributors to add their own signature through a pull request.",
+    "solution": "I created a Markdown signature in the signatures directory with my GitHub handle, batch year and learning goals.",
+    "impact": "The workbook now records my participation in the 2026 cohort and the goals I brought to the exercise.",
+    "skills": [
+      "Markdown",
+      "Git branching",
+      "GitHub pull requests"
+    ]
+  },
+  {
+    "repository": "ssagar1999/our-dev-wall",
+    "number": 64,
+    "title": "firstpr",
+    "mergedAt": "2026-08-21",
+    "problem": "Our Dev Wall asked students to submit a contributor profile to the shared class repository as a first pull request.",
+    "solution": "I added a profile-file entry under my name in the students directory and submitted it through GitHub.",
+    "impact": "The merge recorded my first contribution to the class repository and added an entry under my name.",
+    "skills": [
+      "Git",
+      "GitHub pull requests"
+    ]
+  },
+  {
+    "repository": "aryansirohi2121-coder/digital-detective-8426",
+    "number": 1,
+    "title": "Add My Learning section to root README",
+    "mergedAt": "2026-11-15",
+    "problem": "Mission 6 asked for a learning summary. The root README also had a broken Mission 5 link and incomplete instructions for the number converter.",
+    "solution": "I added a structured “My Learning” section, fixed the Mission 5 link, and documented how to run the converter and interpret its output.",
+    "impact": "Readers can find the mission, review the learning outcomes, and reproduce the binary and hexadecimal conversion exercise.",
+    "skills": [
+      "Markdown",
+      "Technical documentation",
+      "Python CLI documentation"
+    ]
+  }
+]

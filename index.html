@@ -6,24 +6,29 @@
 <meta name="description" content="Aryan Sirohi — Computer Science student at Newton School of Technology, developer and curious builder.">
 <title>Aryan Sirohi · Moonlit Studio</title>
 <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="open-source.css">
+<link rel="stylesheet" href="motion.css">
 </head>
 <body>
 <header class="header">
+<div class="scroll-progress" aria-hidden="true"></div>
 <a class="brand" href="#home"><strong>Aryan Sirohi<span>.</span></strong><small>CSE @ NST</small></a>
 <button class="menu-toggle" aria-expanded="false" aria-controls="nav">Menu</button>
-<nav id="nav" aria-label="Main navigation"><a href="#home" class="active">Home</a><a href="#about">About</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#hackathons">Hackathons</a><a href="#contact">Contact</a></nav>
+<nav id="nav" aria-label="Main navigation"><a href="#home" class="active" aria-current="location">Home</a><a href="#about">About Me</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#open-source" class="open-source-nav"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 5v6m0-5.5A3.5 3.5 0 0 0 7.5 9H10"/><circle cx="4" cy="3" r="2"/><circle cx="4" cy="13" r="2"/><circle cx="12" cy="9" r="2"/></svg>Open Source</a><a href="#hackathons">Hackathons</a><a href="#beyond-coding">Beyond Coding</a><a href="#contact">Contact</a></nav>
 </header>
 <main>
 <section class="hero" id="home" aria-labelledby="hero-title">
 <div class="scene" id="scene">
-<img class="room" src="assets/moonlit-room.png" alt="A quiet Japanese-inspired workspace with a glowing lantern, laptop, books, bonsai, and moonlit mountains.">
+<img class="room" src="assets/moonlit-room.png" width="1672" height="941" fetchpriority="high" alt="A quiet Japanese-inspired workspace with a glowing lantern, laptop, books, bonsai, and moonlit mountains.">
 <div class="window-motion" id="window-motion" aria-hidden="true">
+  <div class="mountain-depth"></div>
+  <div class="moon-depth"></div>
   <div class="canopy-motion"><div class="canopy-image"></div></div>
   <div class="sky-clouds"><div class="cloud-band cloud-band-a"></div><div class="cloud-band cloud-band-b"></div><div class="cloud-band cloud-band-c"></div></div>
   <div class="valley-mist"><div class="mist-wisp mist-wisp-one"></div><div class="mist-wisp mist-wisp-two"></div></div>
   <div class="falling-maples"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
 </div>
-<div class="light-overlay"></div><div class="vignette"></div>
+<div class="light-overlay"></div><div class="lantern-light" aria-hidden="true"></div><div class="vignette"></div>
 <div class="hero-title"><h1 id="hero-title">Aryan Sirohi<span>.</span></h1><p>Developer. Student. Curious builder.</p></div>
 <div class="spots" id="spots">
 <button class="spot lamp" style="--x:24%;--y:62%;--w:7%;--h:20%" data-light aria-label="Toggle room lighting" aria-pressed="false"><i></i><span>Lighting</span></button>
@@ -31,6 +36,8 @@
 <a class="spot" style="--x:50%;--y:63.5%;--w:16%;--h:19%" href="#projects"><i></i><span>Projects</span></a>
 <a class="spot" style="--x:67%;--y:72.5%;--w:6%;--h:5%" href="#contact"><i></i><span>Contact</span></a>
 <a class="spot" style="--x:76%;--y:60%;--w:16%;--h:23%" href="#about"><i></i><span>About me</span></a>
+<a class="spot plaque-spot" href="#open-source" aria-label="Open Source"><span aria-hidden="true">Open Source</span></a>
+<img class="desk-plaque" src="assets/open-source-plaque.webp" alt="" width="119" height="113" draggable="false">
 <a class="spot" style="--x:93.5%;--y:47%;--w:8%;--h:21%" href="#hackathons"><i></i><span>Hackathons</span></a>
 </div>
 </div>
@@ -38,13 +45,59 @@
 <div class="mobile-hero"><h1>Aryan Sirohi<span>.</span></h1><p>Developer. Student. Curious builder.</p></div>
 </section>
 <div class="content">
-<section id="about" class="section about">
-<div class="portrait"><img src="assets/aryan-portrait.png" alt="Aryan Sirohi wearing glasses and a black leather jacket"><div class="portrait-footer">Aryan Sirohi <span>CSE @ NST</span></div></div>
-<div class="about-copy"><p class="eyebrow">About me</p><h2>Hi, I'm Aryan Sirohi.</h2><p>I study Computer Science and Engineering at Newton School of Technology, with a specialization in Artificial Intelligence and Machine Learning. I enjoy programming, developing software, and contributing to open-source projects.</p><p>Sports and fitness are also a big part of my life, helping me build discipline, stay focused, and keep improving.</p><p>I'm interested in problem solving, AI/ML, system design, and game development.</p><div class="actions"><a class="button primary" href="#projects">View projects</a><a class="button" href="assets/Aryan_Sirohi_Resume_Updated.pdf" target="_blank" rel="noopener">View résumé</a></div></div>
-</section>
+<section id="about" class="section about"><div class="portrait"><img src="assets/aryan-portrait.png" alt="Aryan Sirohi wearing glasses and a black leather jacket"><div class="portrait-footer">Aryan Sirohi <span>CSE @ NST</span></div></div><div class="about-copy"><p class="eyebrow">About me</p><h2>Hi, I'm Aryan Sirohi.</h2><p>I study Computer Science and Engineering at Newton School of Technology, with a specialization in Artificial Intelligence and Machine Learning. I enjoy programming, developing software, and contributing to open-source projects.</p><p>Sports and fitness are also a big part of my life, helping me build discipline, stay focused, and keep improving.</p><p>I'm interested in problem solving, AI/ML, system design, and game development.</p><div class="actions"><a class="button primary" href="#projects">View projects</a><a class="button resume-button" href="assets/Aryan_Sirohi_Resume.pdf" target="_blank" rel="noopener noreferrer"><svg class="resume-icon" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 2.5h6.5L15 6v11.5H5zM11.5 2.5V6H15M7.5 9.25h5m-5 3h5"/></svg>View résumé</a></div></div></section>
+
 <section id="projects" class="section">
 <div class="section-head"><h2>My Projects.</h2></div>
-<article class="project"><img src="assets/shadow-instinct.webp" alt="Shadow Instinct gameplay showing two fighters in an underground arena" loading="lazy"><div class="project-copy"><p class="eyebrow">Python fighting game</p><h3>Shadow Instinct</h3><p>A fast-paced 2D fighting game developed with Python and Pygame, featuring distinct characters and special moves.</p><div class="tags"><span>Python</span><span>Pygame</span><span>Game Dev</span></div><a class="button primary" href="https://github.com/aryansirohi2121-coder/shadow-instinct" target="_blank" rel="noopener">View on GitHub</a></div></article>
+<article class="project shelfsync-project" aria-labelledby="shelfsync-title">
+  <div class="shelfsync-preview">
+    <img src="assets/ShelfSync_Actual_Storefront_Thumbnail.jpg" alt="ShelfSync storefront with product search, a city selector set to Pune and the shop catalog banner" width="1563" height="593" loading="lazy" decoding="async">
+  </div>
+  <div class="shelfsync-body">
+    <div class="shelfsync-overview">
+      <p class="eyebrow">Full-Stack E-Commerce Platform</p>
+      <div class="shelfsync-heading">
+        <h3 id="shelfsync-title">ShelfSync</h3>
+        <span class="project-team-badge">Hackathon Team Project</span>
+      </div>
+      <p>ShelfSync is a commerce prototype that helps local retailers sell online, synchronize inventory across cities, fulfill orders and understand their earnings.</p>
+      <div class="shelfsync-role">
+        <h4>My role · <span>Data Researcher</span></h4>
+        <p>I researched retail operations, inventory management and how retailers use data to make business decisions, supporting the team’s development of ShelfSync.</p>
+      </div>
+      <div class="actions shelfsync-actions">
+        <a class="button primary" href="https://shelf-sync-tau.vercel.app/" target="_blank" rel="noopener noreferrer">Live Demo</a>
+        <a class="button" href="https://github.com/MehulNegi/Shelf-Sync" target="_blank" rel="noopener noreferrer">GitHub Repository</a>
+      </div>
+      <p class="shelfsync-deployment">The Vercel frontend is live. Cloud backend and worker deployment is in progress, so live inventory, checkout and retailer metrics may be unavailable.</p>
+    </div>
+    <div class="shelfsync-details">
+      <h4>Project features</h4>
+      <ul class="shelfsync-features">
+        <li>Real-time inventory sync</li>
+        <li>Multi-city retail management</li>
+        <li>Customer storefront</li>
+        <li>Retailer dashboard</li>
+        <li>Order management</li>
+        <li>Product search</li>
+        <li>Earnings insights</li>
+        <li>Stock reservations</li>
+      </ul>
+      <h4>Tech stack</h4>
+      <ul class="shelfsync-stack" role="list">
+        <li><img src="assets/brands/react.svg" alt="" width="15" height="15">React</li>
+        <li><img src="assets/brands/typescript.svg" alt="" width="15" height="15">TypeScript</li>
+        <li><img src="assets/brands/vite.svg" alt="" width="15" height="15">Vite</li>
+        <li><img src="assets/brands/tailwindcss.svg" alt="" width="15" height="15">Tailwind CSS</li>
+        <li><img src="assets/brands/nodedotjs.svg" alt="" width="15" height="15">Node.js</li>
+        <li><img src="assets/brands/fastify.svg" alt="" width="15" height="15">Fastify</li>
+        <li><img src="assets/brands/postgresql.svg" alt="" width="15" height="15">PostgreSQL</li>
+        <li><img src="assets/brands/apachekafka.svg" alt="" width="15" height="15">Kafka</li>
+        <li><img src="assets/brands/opensearch.svg" alt="" width="15" height="15">OpenSearch</li>
+      </ul>
+    </div>
+  </div>
+</article>
 </section>
 <section id="skills" class="section">
 <div class="section-head"><h2>My Skills.</h2></div>
@@ -55,6 +108,15 @@
 <article><img src="assets/brands/bash.png" alt=""><div><h3>Bash</h3><p>Command line</p></div></article>
 </div>
 </section>
+<section id="open-source" class="section open-source-section" aria-labelledby="contributions-title">
+<div class="section-head"><h2 id="contributions-title"><svg class="section-merge-icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 5v6m0-5.5A3.5 3.5 0 0 0 7.5 9H10"/><circle cx="4" cy="3" r="2"/><circle cx="4" cy="13" r="2"/><circle cx="12" cy="9" r="2"/></svg>Open Source</h2><p class="contribution-count" id="contribution-count" role="status"></p></div>
+<div class="contribution-list" id="contribution-list"></div>
+<noscript><a class="button" href="https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Aaryansirohi2121-coder&amp;type=pullrequests" target="_blank" rel="noopener noreferrer">View merged pull requests on GitHub</a></noscript>
+</section>
+<template id="contribution-card">
+<article class="contribution-card"><h3 class="contribution-heading"><button class="contribution-toggle" type="button" aria-expanded="false"><img class="repository-icon" src="assets/brands/github.png" alt=""><span class="contribution-label"><span class="contribution-title"></span><span class="contribution-meta"><span class="contribution-repo"></span><span class="contribution-number"></span></span></span><span class="merged-badge"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 5v6m0-5.5A3.5 3.5 0 0 0 7.5 9H10"/><circle cx="4" cy="3" r="2"/><circle cx="4" cy="13" r="2"/><circle cx="12" cy="9" r="2"/></svg>Merged</span><svg class="contribution-chevron" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="m5 8 5 5 5-5" stroke-linecap="round" stroke-linejoin="round"/></svg></button></h3><div class="contribution-panel" inert><div class="contribution-clip"><div class="contribution-details"><dl class="contribution-facts"></dl><div class="contribution-description"></div><div class="contribution-actions"></div></div></div></div></article>
+</template>
+<script type="application/json" id="contributions-fallback">[{"repository":"NST-DEVFORGE/DevForge","number":161,"title":"fix(a11y): connect labels to form fields in offer-letter admin forms","mergedAt":"2026-09-24","issue":79,"problem":"The offer-letter form rendered labels beside their inputs without associating them. The bulk recipients textarea also lacked an accessible name.","solution":"I wrapped fields in their native labels in both admin forms and gave the bulk textarea the accessible name “Recipients.”","impact":"Assistive technology can announce what the controls are for, and clicking a visible label focuses its field.","skills":["React","TypeScript","HTML form accessibility","ARIA"]},{"repository":"estherg12/ChessGameBot","number":9,"title":"feat: integrate audio feedback using pygame.mixer","mergedAt":"2026-12-09","issue":2,"problem":"The chess game had no audible cues for moves or changes in game state.","solution":"I integrated pygame.mixer and routed player and bot moves through a shared helper that selects a move, capture, check or game-over cue. The loader accepts optional WAV or OGG files and handles unavailable audio devices.","impact":"With audio assets installed, players can hear what happened on the board. Play still works when audio is unavailable.","skills":["Python","Pygame","pygame.mixer","Exception handling"]},{"repository":"estherg12/ChessGameBot","number":8,"title":"Highlight valid destination squares with dots on piece click (#1)","mergedAt":"2026-12-09","issue":1,"problem":"Selecting a piece gave players no visual indication of its legal destinations or capture options.","solution":"I used the board’s legal moves to draw dots on open squares and rings for captures. The hints update when players change their selection and clear after a move or deselection.","impact":"Players can see where a selected piece can move and distinguish captures at a glance.","skills":["Python","Pygame","python-chess","UI state management"]},{"repository":"estherg12/ChessGameBot","number":7,"title":"Fix bot thinking delay (#5)","mergedAt":"2026-09-14","issue":5,"problem":"The bot moved almost immediately on shallow searches, making its turns feel abrupt.","solution":"I added a randomized 500–1,500 ms delay and used pygame.time.get_ticks() to track it in the main loop before starting the bot’s move search.","impact":"Bot turns have a more natural pause, and the window continues processing events during the wait.","skills":["Python","Pygame","Event loops","Non-blocking timers"]},{"repository":"NST-DEVFORGE/workbook","number":35,"title":"Sign the workbook: Aryan Sirohi","mergedAt":"2026-09-22","problem":"The workbook onboarding exercise asked contributors to add their own signature through a pull request.","solution":"I created a Markdown signature in the signatures directory with my GitHub handle, batch year and learning goals.","impact":"The workbook now records my participation in the 2026 cohort and the goals I brought to the exercise.","skills":["Markdown","Git branching","GitHub pull requests"]},{"repository":"ssagar1999/our-dev-wall","number":64,"title":"firstpr","mergedAt":"2026-08-21","problem":"Our Dev Wall asked students to submit a contributor profile to the shared class repository as a first pull request.","solution":"I added a profile-file entry under my name in the students directory and submitted it through GitHub.","impact":"The merge recorded my first contribution to the class repository and added an entry under my name.","skills":["Git","GitHub pull requests"]},{"repository":"aryansirohi2121-coder/digital-detective-8426","number":1,"title":"Add My Learning section to root README","mergedAt":"2026-11-15","problem":"Mission 6 asked for a learning summary. The root README also had a broken Mission 5 link and incomplete instructions for the number converter.","solution":"I added a structured “My Learning” section, fixed the Mission 5 link, and documented how to run the converter and interpret its output.","impact":"Readers can find the mission, review the learning outcomes, and reproduce the binary and hexadecimal conversion exercise.","skills":["Markdown","Technical documentation","Python CLI documentation"]}]</script>
 <section id="hackathons" class="section">
 <div class="section-head"><h2>Hackathons &amp; Tech Events.</h2></div>
 <div class="events">
@@ -62,6 +124,14 @@
 <article class="event"><button class="cert-thumb" data-cert="assets/certificates/hacktoberfest-preview.webp" data-title="Hacktoberfest 2026"><img src="assets/certificates/hacktoberfest-preview.webp" alt="Hacktoberfest certificate of attendance" loading="lazy"></button><div class="event-content"><p class="eyebrow">Event attendee</p><h3>Hacktoberfest 2026</h3><dl><dt>Date</dt><dd>30 October 2026</dd><dt>Event</dt><dd>Hack Day Bengaluru × Devforge</dd></dl><div class="actions"><button class="button" data-cert="assets/certificates/hacktoberfest-preview.webp" data-title="Hacktoberfest 2026">View certificate</button><a class="button" href="assets/certificates/hacktoberfest-2026.pdf" download>Download</a></div></div></article>
 </div>
 </section>
+<section id="beyond-coding" class="section beyond-coding" aria-labelledby="beyond-title">
+<div class="section-head"><h2 id="beyond-title">Beyond Coding.</h2></div>
+<div class="interests-grid">
+<article class="interest-card"><span class="interest-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8h12a4 4 0 0 1 3.8 5.2l-1.1 3.5a2.5 2.5 0 0 1-4.2 1L14 16h-4l-2.5 1.7a2.5 2.5 0 0 1-4.2-1l-1.1-3.5A4 4 0 0 1 6 8Z"/><path d="M7 11v4m-2-2h4m6-1h.01m3 2h.01"/></svg></span><h3>Gaming</h3><p>Strategy, competition and immersive gaming experiences.</p></article>
+<article class="interest-card"><span class="interest-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10v4m3-7v10m3-8v6m0-3h6m0-3v6m3-8v10m3-7v4"/></svg></span><h3>Workout</h3><p>Building strength, discipline and consistency through fitness.</p></article>
+<article class="interest-card"><span class="interest-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h18v13H3z"/><circle cx="12" cy="13.5" r="4"/><path d="M7 7l1.2-3h7.6L17 7m2 3h.01"/></svg></span><h3>Photography</h3><p>Capturing moments from a different perspective.</p></article>
+<article class="interest-card"><span class="interest-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2Z"/><path d="M2 10h20M7 5l4 5m2-5 4 5m-10 9 4-9m2 9 4-9m2 9 3-6"/></svg></span><h3>Video Editing</h3><p>Turning ideas into cinematic visual stories.</p></article>
+</div></section>
 <section id="contact" class="section contact">
 <div class="section-head"><p class="eyebrow">My Communication Platforms</p><h2>Let's talk.</h2></div>
 <div class="socials">
@@ -70,7 +140,7 @@
 <a href="https://x.com/mearyansirohi" target="_blank" rel="noopener"><img src="assets/brands/x.png" alt=""><div><h3>X</h3><p>@mearyansirohi</p></div><span>Visit</span></a>
 <a href="mailto:aryansirohi2121@gmail.com"><img src="assets/brands/gmail.png" alt=""><div><h3>Gmail</h3><p>aryansirohi2121@gmail.com</p></div><span>Email</span></a>
 </div>
-<div class="resume-row"><div><h3>Résumé</h3><p>My education, skills and experience.</p></div><div class="actions"><a class="button" href="assets/Aryan_Sirohi_Resume_Updated.pdf" target="_blank" rel="noopener">View résumé</a><a class="button primary" href="assets/Aryan_Sirohi_Resume_Updated.pdf" download>Download PDF</a></div></div>
+<div class="resume-row"><div><h3>Résumé</h3><p>My education, skills and experience.</p></div><div class="actions"><a class="button resume-button" href="assets/Aryan_Sirohi_Resume.pdf" target="_blank" rel="noopener noreferrer"><svg class="resume-icon" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 2.5h6.5L15 6v11.5H5zM11.5 2.5V6H15M7.5 9.25h5m-5 3h5"/></svg>View résumé</a><a class="button primary resume-button" href="assets/Aryan_Sirohi_Resume.pdf" download="Aryan_Sirohi_Resume.pdf"><svg class="resume-icon" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 2.5h6.5L15 6v11.5H5zM11.5 2.5V6H15M7.5 9.25h5m-5 3h5"/></svg>Download résumé</a></div></div>
 </section>
 </div>
 </main>
@@ -85,8 +155,16 @@
     <h2>Aryan Sirohi<span>.</span></h2>
     <p class="intro-subtitle">Developer. Student. Curious builder.</p>
   </div>
-  <button id="skip-intro" class="intro-skip" autofocus>Skip intro</button>
+  <button id="skip-intro" class="intro-skip">Skip intro</button>
 </div>
 <audio id="intro-ambience" preload="auto" src="assets/audio/moonlit-intro.mp3"></audio>
 <audio id="night-ambience" preload="none" loop src="assets/audio/moonlit-night-ambience.mp3"></audio>
-<script src="script.js"></script></body></html>
+<script src="script.js"></script><script src="open-source.js"></script>
+<script>
+if (location.protocol === 'file:') {
+  const resumeDownload = document.createElement('script');
+  resumeDownload.src = 'assets/resume-preview-download.js';
+  document.body.append(resumeDownload);
+}
+</script>
+</body></html>

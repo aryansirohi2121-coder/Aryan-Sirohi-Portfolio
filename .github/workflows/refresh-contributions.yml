@@ -1,0 +1,46 @@
+name: Refresh Open Source contributions
+
+on:
+  schedule:
+    - cron: '28 4 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: refresh-contributions
+
+jobs:
+  refresh:
+    if: github.repository == 'aryansirohi2121-coder/Aryan-Sirohi-Portfolio' && github.ref_name == github.event.repository.default_branch
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v6
+
+      - name: Verify public merges and refresh the local snapshot
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 scripts/refresh-contributions.py
+
+      - name: Commit contribution updates
+        id: update
+        run: |
+          if git diff --quiet -- contributions.json index.html; then
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- contributions.json index.html
+          git commit -m 'Refresh public Open Source contributions'
+          git push
+          echo 'changed=true' >> "$GITHUB_OUTPUT"
+
+      # A push using GITHUB_TOKEN does not trigger the branch-based Pages build.
+      - name: Request a Pages build
+        if: steps.update.outputs.changed == 'true' && github.event.repository.has_pages
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds" --silent
