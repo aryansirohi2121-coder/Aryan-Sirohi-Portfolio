@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0b0a09">
+<meta name="description" content="Aryan Sirohi — Computer Science student at Newton School of Technology, developer and curious builder.">
+<title>Aryan Sirohi · Moonlit Studio</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="header">
+<a class="brand" href="#home"><strong>Aryan Sirohi<span>.</span></strong><small>CSE @ NST</small></a>
+<button class="menu-toggle" aria-expanded="false" aria-controls="nav">Menu</button>
+<nav id="nav" aria-label="Main navigation"><a href="#home" class="active">Home</a><a href="#about">About</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#hackathons">Hackathons</a><a href="#contact">Contact</a></nav>
+</header>
+<main>
+<section class="hero" id="home" aria-labelledby="hero-title">
+<div class="scene" id="scene">
+<img class="room" src="assets/moonlit-room.png" alt="A quiet Japanese-inspired workspace with a glowing lantern, laptop, books, bonsai, and moonlit mountains.">
+<div class="window-motion" id="window-motion" aria-hidden="true">
+  <div class="canopy-motion"><div class="canopy-image"></div></div>
+  <div class="sky-clouds"><div class="cloud-band cloud-band-a"></div><div class="cloud-band cloud-band-b"></div><div class="cloud-band cloud-band-c"></div></div>
+  <div class="valley-mist"><div class="mist-wisp mist-wisp-one"></div><div class="mist-wisp mist-wisp-two"></div></div>
+  <div class="falling-maples"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+</div>
+<div class="light-overlay"></div><div class="vignette"></div>
+<div class="hero-title"><h1 id="hero-title">Aryan Sirohi<span>.</span></h1><p>Developer. Student. Curious builder.</p></div>
+<div class="spots" id="spots">
+<button class="spot lamp" style="--x:24%;--y:62%;--w:7%;--h:20%" data-light aria-label="Toggle room lighting" aria-pressed="false"><i></i><span>Lighting</span></button>
+<a class="spot" style="--x:34.5%;--y:69%;--w:10%;--h:8%" href="#skills"><i></i><span>Skills</span></a>
+<a class="spot" style="--x:50%;--y:63.5%;--w:16%;--h:19%" href="#projects"><i></i><span>Projects</span></a>
+<a class="spot" style="--x:67%;--y:72.5%;--w:6%;--h:5%" href="#contact"><i></i><span>Contact</span></a>
+<a class="spot" style="--x:76%;--y:60%;--w:16%;--h:23%" href="#about"><i></i><span>About me</span></a>
+<a class="spot" style="--x:93.5%;--y:47%;--w:8%;--h:21%" href="#hackathons"><i></i><span>Hackathons</span></a>
+</div>
+</div>
+<div class="hero-controls"><div class="room-help"><span class="live-dot"></span><span>Explore my workspace</span></div><a class="scroll-link" href="#about"><span class="mouse"></span> Scroll to discover</a><div class="controls"><button id="replay-intro" aria-label="Replay intro">Replay intro</button><button id="hints" aria-pressed="false">Show hotspots</button><button id="lighting" aria-pressed="false">Dim lights</button><button class="sound-toggle" id="sound-toggle" aria-pressed="false">Enable sound</button></div></div>
+<div class="mobile-hero"><h1>Aryan Sirohi<span>.</span></h1><p>Developer. Student. Curious builder.</p></div>
+</section>
+<div class="content">
+<section id="about" class="section about">
+<div class="portrait"><img src="assets/aryan-portrait.png" alt="Aryan Sirohi wearing glasses and a black leather jacket"><div class="portrait-footer">Aryan Sirohi <span>CSE @ NST</span></div></div>
+<div class="about-copy"><p class="eyebrow">About me</p><h2>Hi, I'm Aryan Sirohi.</h2><p>I study Computer Science and Engineering at Newton School of Technology, with a specialization in Artificial Intelligence and Machine Learning. I enjoy programming, developing software, and contributing to open-source projects.</p><p>Sports and fitness are also a big part of my life, helping me build discipline, stay focused, and keep improving.</p><p>I'm interested in problem solving, AI/ML, system design, and game development.</p><div class="actions"><a class="button primary" href="#projects">View projects</a><a class="button" href="assets/Aryan_Sirohi_Resume_Updated.pdf" target="_blank" rel="noopener">View résumé</a></div></div>
+</section>
+<section id="projects" class="section">
+<div class="section-head"><h2>My Projects.</h2></div>
+<article class="project"><img src="assets/shadow-instinct.webp" alt="Shadow Instinct gameplay showing two fighters in an underground arena" loading="lazy"><div class="project-copy"><p class="eyebrow">Python fighting game</p><h3>Shadow Instinct</h3><p>A fast-paced 2D fighting game developed with Python and Pygame, featuring distinct characters and special moves.</p><div class="tags"><span>Python</span><span>Pygame</span><span>Game Dev</span></div><a class="button primary" href="https://github.com/aryansirohi2121-coder/shadow-instinct" target="_blank" rel="noopener">View on GitHub</a></div></article>
+</section>
+<section id="skills" class="section">
+<div class="section-head"><h2>My Skills.</h2></div>
+<div class="skill-list">
+<article><img src="assets/brands/python.png" alt=""><div><h3>Python</h3><p>Programming</p></div></article>
+<article><img src="assets/brands/html.png" alt=""><div><h3>HTML</h3><p>Web development</p></div></article>
+<article><img src="assets/brands/css.png" alt=""><div><h3>CSS</h3><p>Styling</p></div></article>
+<article><img src="assets/brands/bash.png" alt=""><div><h3>Bash</h3><p>Command line</p></div></article>
+</div>
+</section>
+<section id="hackathons" class="section">
+<div class="section-head"><h2>Hackathons &amp; Tech Events.</h2></div>
+<div class="events">
+<article class="event"><button class="cert-thumb" data-cert="assets/certificates/build-bengaluru-2-0.png" data-title="Build Bengaluru Hackathon 2.0"><img src="assets/certificates/build-bengaluru-preview.webp" alt="Build Bengaluru participation certificate" loading="lazy"></button><div class="event-content"><p class="eyebrow">Hackathon participant</p><h3>Build Bengaluru Hackathon 2.0</h3><dl><dt>Date</dt><dd>21–22 November</dd><dt>Powered by</dt><dd>HackBriven</dd><dt>Location</dt><dd>Newton School of Technology, Bengaluru</dd></dl><div class="actions"><button class="button" data-cert="assets/certificates/build-bengaluru-2-0.png" data-title="Build Bengaluru Hackathon 2.0">View certificate</button><a class="button" href="assets/certificates/build-bengaluru-2-0.png" download>Download</a></div></div></article>
+<article class="event"><button class="cert-thumb" data-cert="assets/certificates/hacktoberfest-preview.webp" data-title="Hacktoberfest 2026"><img src="assets/certificates/hacktoberfest-preview.webp" alt="Hacktoberfest certificate of attendance" loading="lazy"></button><div class="event-content"><p class="eyebrow">Event attendee</p><h3>Hacktoberfest 2026</h3><dl><dt>Date</dt><dd>30 October 2026</dd><dt>Event</dt><dd>Hack Day Bengaluru × Devforge</dd></dl><div class="actions"><button class="button" data-cert="assets/certificates/hacktoberfest-preview.webp" data-title="Hacktoberfest 2026">View certificate</button><a class="button" href="assets/certificates/hacktoberfest-2026.pdf" download>Download</a></div></div></article>
+</div>
+</section>
+<section id="contact" class="section contact">
+<div class="section-head"><p class="eyebrow">My Communication Platforms</p><h2>Let's talk.</h2></div>
+<div class="socials">
+<a href="https://github.com/aryansirohi2121-coder" target="_blank" rel="noopener"><img src="assets/brands/github.png" alt=""><div><h3>GitHub</h3><p>aryansirohi2121-coder</p></div><span>Visit</span></a>
+<a href="https://www.linkedin.com/in/aryan-sirohi-4a47b5421/" target="_blank" rel="noopener"><img src="assets/brands/linkedin.png" alt=""><div><h3>LinkedIn</h3><p>aryan-sirohi-4a47b5421</p></div><span>Visit</span></a>
+<a href="https://x.com/mearyansirohi" target="_blank" rel="noopener"><img src="assets/brands/x.png" alt=""><div><h3>X</h3><p>@mearyansirohi</p></div><span>Visit</span></a>
+<a href="mailto:aryansirohi2121@gmail.com"><img src="assets/brands/gmail.png" alt=""><div><h3>Gmail</h3><p>aryansirohi2121@gmail.com</p></div><span>Email</span></a>
+</div>
+<div class="resume-row"><div><h3>Résumé</h3><p>My education, skills and experience.</p></div><div class="actions"><a class="button" href="assets/Aryan_Sirohi_Resume_Updated.pdf" target="_blank" rel="noopener">View résumé</a><a class="button primary" href="assets/Aryan_Sirohi_Resume_Updated.pdf" download>Download PDF</a></div></div>
+</section>
+</div>
+</main>
+<footer><span>© 2026 Aryan Sirohi</span><a href="#home">Back to workspace</a></footer>
+<dialog id="certificate-dialog"><div class="dialog-head"><h2 id="cert-title">Certificate</h2><button id="close-cert" aria-label="Close certificate">×</button></div><img id="cert-img" alt=""><a id="cert-full" class="button" target="_blank" rel="noopener">Open full size</a></dialog>
+<div id="studio-intro" class="studio-intro" role="dialog" aria-modal="true" aria-label="Welcome to Moonlit Studio" hidden>
+  <div class="intro-scene" aria-hidden="true"></div>
+  <div class="intro-door intro-door-left" aria-hidden="true"></div>
+  <div class="intro-door intro-door-right" aria-hidden="true"></div>
+  <div class="intro-message">
+    <p class="intro-studio">Moonlit Studio</p>
+    <h2>Aryan Sirohi<span>.</span></h2>
+    <p class="intro-subtitle">Developer. Student. Curious builder.</p>
+  </div>
+  <button id="skip-intro" class="intro-skip" autofocus>Skip intro</button>
+</div>
+<audio id="intro-ambience" preload="auto" src="assets/audio/moonlit-intro.mp3"></audio>
+<audio id="night-ambience" preload="none" loop src="assets/audio/moonlit-night-ambience.mp3"></audio>
+<script src="script.js"></script></body></html>

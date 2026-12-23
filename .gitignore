@@ -1,0 +1,41 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Linux
+*~
+.directory
+
+# Editors & IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*.sublime-workspace
+*.sublime-project
+
+# Logs & temporary files
+*.log
+*.tmp
+*.bak
+*.orig
+
+# Local environment & secrets
+.env
+.env.*
+*.local
+
+# Optional local server / tooling artifacts
+node_modules/
+__pycache__/
+*.py[cod]
+.cache/
